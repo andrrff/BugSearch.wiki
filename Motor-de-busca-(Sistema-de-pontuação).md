@@ -1,5 +1,31 @@
 # Sistema de pontuação
 
+## Resultados de pesquisa
+
+Temos um método chamado `FindWebSites` que realiza uma busca de sites com base em um ID, uma consulta (query), a página atual e o número de itens por página. Aqui está uma descrição simplificada do funcionamento desse método:
+
+1. Criação do objeto `SearchResult`: É criada uma instância do objeto `SearchResult` passando o ID fornecido como parâmetro.
+
+2. Normalização da consulta: A consulta é normalizada removendo caracteres especiais e convertendo para letras minúsculas.
+
+3. Divisão e filtragem dos termos: A consulta é dividida em termos, removendo espaços extras e duplicados. Os termos são filtrados com base em seu tamanho, sendo mantidos aqueles com comprimento maior que 3 caracteres se a consulta tiver mais de 2 caracteres, ou maior que 1 caracter caso contrário.
+
+4. Busca paralela de eventos: Para cada termo na lista de termos, é realizada uma busca paralela nos eventos (`collectionEvents`). A busca é feita com base em várias condições, incluindo a verificação se o termo está contido nas propriedades do evento, como `Terms`, `Title`, `Url`, `Description`, `Name` e `Body`.
+
+5. Cálculo dos pontos (Pts): Para cada evento encontrado, são calculados os pontos (`Pts`) com base em uma fórmula que considera a presença do termo nas várias propriedades do evento. Quanto mais relevante o termo em uma propriedade, maior será a pontuação atribuída.
+
+6. Preparação da descrição: Se a descrição do evento estiver vazia, é utilizado o conteúdo do corpo (`Body`) para gerar uma descrição limitada ao redor do termo encontrado.
+
+7. Adição dos resultados de pesquisa: Os resultados de pesquisa são adicionados ao objeto `result`, incluindo informações como nome, link, favicon, título, descrição, tipo, imagem, localidade e pontuação (`Pts`) do evento.
+
+8. Ordenação e remoção de duplicatas: A lista de resultados de pesquisa é ordenada por pontuação (`Pts`) em ordem decrescente e, em seguida, são removidos os resultados duplicados com base no título do site.
+
+9. Retorno dos resultados: O objeto `result` com os resultados de pesquisa é retornado.
+
+Além disso, o código apresenta um método auxiliar chamado `NormalizeString` que normaliza uma string removendo caracteres especiais e convertendo para letras minúsculas.
+
+Em resumo, o método `FindWebSites` realiza uma busca paralela em uma lista de eventos com base em uma consulta e retorna os resultados de pesquisa ordenados por relevância.
+
 ## Pré-Pontuação
 
 Ocorre em tempo de persistência.
