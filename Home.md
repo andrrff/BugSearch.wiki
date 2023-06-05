@@ -19,5 +19,3 @@ Todos os serviços do lado do Cliente são contidos em containers Docker e podem
 O projeto BugSearch V2 possui arquitetura distribuída, com o lado do Bot e o lado do Cliente interagindo por meio de serviços e bancos de dados. O MongoDB é utilizado para armazenar os dados coletados pelo crawler, o RabbitMQ para o envio e recebimento de eventos e o Seq para registro de logs.
 
 Para contribuir com o projeto BugSearch, é possível abrir issues e enviar pull requests no repositório do GitHub.
-
-O projeto é licenciado nos termos da licença Apache.
