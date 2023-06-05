@@ -26,6 +26,15 @@ Além disso, o código apresenta um método auxiliar chamado `NormalizeString` q
 
 Em resumo, o método `FindWebSites` realiza uma busca paralela em uma lista de eventos com base em uma consulta e retorna os resultados de pesquisa ordenados por relevância.
 
+## Equação
+
+```
+f(x, term) = 
+  { 0,                           se IsNullOrEmpty(x.Name) }
+  { term.Length * 20,            se NormalizeString(x.Name).Contains(term) }
+  { term.Length * -0.1,          caso contrário }
+```
+
 ## Pré-Pontuação
 
 Ocorre em tempo de persistência.
