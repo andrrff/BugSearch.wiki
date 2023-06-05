@@ -1,7 +1,7 @@
 Welcome to the BugSearch wiki!
 
 ![image](https://github.com/andrrff/BugSearch/assets/13167954/0d281efa-b74f-4ed2-b07c-a46fbb1969f3)
-Interface gráfica feita por Vinicius Schneider https://github.com/1mrschneider/bug_search_ui
+Interface gráfica feita por _**Vinicius Schneider**_ https://github.com/1mrschneider/bug_search_ui
 
 
 BugSearch V2 é um motor de pesquisa de páginas indexadas pelo crawler BugSearch.Crawler. Ele consiste em duas partes principais: o lado do Bot e o lado do Cliente.
