@@ -1,5 +1,8 @@
 Welcome to the BugSearch wiki!
 
+![image](https://github.com/andrrff/BugSearch/assets/13167954/0d281efa-b74f-4ed2-b07c-a46fbb1969f3)
+
+
 BugSearch V2 é um motor de pesquisa de páginas indexadas pelo crawler BugSearch.Crawler. Ele consiste em duas partes principais: o lado do Bot e o lado do Cliente.
 
 O lado do Bot é responsável pela execução do crawler, que explora páginas da web e verifica recursivamente os links contidos nelas. Os dados são persistidos em duas coleções no MongoDB: uma para armazenar o dicionário de termos e outra para armazenar os EventCrawlers. O EventCrawler é um modelo que contém informações sobre cada evento encontrado, como URL, favicon, título, descrição, corpo, termos e pontuação.
