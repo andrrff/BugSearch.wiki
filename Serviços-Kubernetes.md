@@ -87,6 +87,11 @@ docker run -d --restart unless-stopped -p 5341:80 --name seq -e ACCEPT_EULA=Y da
 
 Essas informações descrevem a estrutura e as configurações do serviço RabbitMQ no ambiente de produção, incluindo o RabbitMQCluster, o ConfigMap e a Secret associada. Certifique-se de adaptar a documentação às necessidades específicas do seu ambiente Kubernetes e às configurações utilizadas.
 
+## Docker(locally)
+```shell
+docker run -d -p 5672:5672 -p 15672:15672 --name rabbitmq rabbitmq:3-management
+```
+
 # OpenAI
 
 ## Secret: openai-creds
@@ -136,6 +141,11 @@ Essas informações descrevem a estrutura e as configurações do Secret que con
   - NodePort: 30000
 
 Certifique-se de adaptar a documentação às necessidades específicas do seu ambiente Kubernetes e às configurações utilizadas.
+
+## Docker(locally)
+```shell
+docker run -d -p 27017:27017 --name mongodb -e MONGO_INITDB_ROOT_USERNAME=admin -e MONGO_INITDB_ROOT_PASSWORD=senha_admin mongo:4.4.18
+```
 
 # Mongo-Express
 
